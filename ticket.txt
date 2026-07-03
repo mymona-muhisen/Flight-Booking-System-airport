@@ -1,0 +1,13 @@
+Ticket Information
+--------------------
+Ticket Number : 1
+Passenger Name: ة
+Flight Number : 3
+Number of Passengers: 166
+Booking Date: 2024-11-22
+Flight Destination : saudi Arabia
+Departure Time: 10 :00
+Arrival Time: 10 :00
+Flight Duration: 5:00
+Class: BUSINESS_CLASS
+Total Amount: $300

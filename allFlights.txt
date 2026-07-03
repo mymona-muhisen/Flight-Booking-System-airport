@@ -1,0 +1,16 @@
+Flight{flight number = 1' ,category =FIRST_CLASS' ,price =500' , destination='Syria', date =2024-10-15, arrivalTime='4:00', flightTime='10:00', numOfSeats=200, remainingSeats=50, airLine='saudi'}
+
+Flight{flight number = 2' ,category =ECONOMY' ,price =150' , destination='Libya', date =2024-12-03, arrivalTime='10 :00', flightTime='5:00', numOfSeats=200, remainingSeats=90, airLine='italy'}
+
+Flight{flight number = 3' ,category =BUSINESS_CLASS' ,price =300' , destination='saudi Arabia', date =2024-11-22, arrivalTime='10 :00', flightTime='5:00', numOfSeats=200, remainingSeats=34, airLine='saudi'}
+
+Flight{flight number = 4' ,category =BUSINESS_CLASS' ,price =300' , destination='Jordan', date =2024-10-16, arrivalTime='10 :00', flightTime='5:00', numOfSeats=200, remainingSeats=13, airLine='saudi'}
+
+Flight{flight number = 5' ,category =BUSINESS_CLASS' ,price =300' , destination='Syria', date =2024-11-20, arrivalTime='6:00', flightTime='10:00', numOfSeats=200, remainingSeats=46, airLine='saudi'}
+
+Flight{flight number = 6' ,category =FIRST_CLASS' ,price =500' , destination='Libya', date =2024-12-03, arrivalTime='10 :00', flightTime='5:00', numOfSeats=200, remainingSeats=53, airLine='italy'}
+
+Flight{flight number = 7' ,category =ECONOMY' ,price =150' , destination='saudi Arabia', date =2024-11-22, arrivalTime='10 :00', flightTime='5:00', numOfSeats=200, remainingSeats=32, airLine='saudi'}
+
+Flight{flight number = 8' ,category =FIRST_CLASS' ,price =500' , destination='Jordan', date =2024-10-16, arrivalTime='10 :00', flightTime='5:00', numOfSeats=200, remainingSeats=38, airLine='saudi'}
+

@@ -1,0 +1,1 @@
+Flight{flight number = 1' ,category =FIRST_CLASS' ,price =500' , destination='Syria', date =2024-10-15, arrivalTime='4:00', flightTime='10:00', numOfSeats=22, remainingSeats=6, airLine='saudi'}

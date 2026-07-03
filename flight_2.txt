@@ -1,0 +1,1 @@
+Flight{flight number = 2' ,category =ECONOMY' ,price =150' , destination='Canada', date =2024-12-03, arrivalTime='10 :00', flightTime='5:00', numOfSeats=50, remainingSeats=5, airLine='italy'}

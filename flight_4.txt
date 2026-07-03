@@ -1,0 +1,1 @@
+Flight{flight number = 4' ,category =BUSINESS_CLASS' ,price =300' , destination='Jordan', date =2024-10-16, arrivalTime='10 :00', flightTime='5:00', numOfSeats=50, remainingSeats=15, airLine='saudi'}
